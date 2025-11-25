@@ -1,0 +1,18 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A5E63;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#134649;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="32" cy="32" r="32" fill="url(#bgGrad)"/>
+
+  <!-- Letter M stylized -->
+  <path d="M 18 42 L 18 22 L 24 30 L 32 22 L 40 30 L 46 22 L 46 42 L 42 42 L 42 28 L 36 36 L 32 32 L 28 36 L 22 28 L 22 42 Z" fill="#F6EFE7"/>
+
+  <!-- Helping hands icon -->
+  <circle cx="32" cy="48" r="2" fill="#C03221"/>
+  <path d="M 28 46 Q 30 44 32 46 Q 34 44 36 46" stroke="#C03221" stroke-width="2" fill="none" stroke-linecap="round"/>
+</svg>
